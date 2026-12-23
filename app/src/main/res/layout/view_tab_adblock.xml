@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🛡️ AdBlock &amp; Escudo Familia"
+            android:textColor="@color/gold_bright"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Bloqueo DNS a nivel de paquete para APKs, YouTube, Spotify, Pornografía y Gore"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:id="@+id/tvAdblockCounterBig"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 anuncios y amenazas bloqueados"
+                android:textColor="@color/status_green"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <Switch
+                android:id="@+id/swAdblockApps"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="8dp"
+                android:checked="true"
+                android:text="AdBlock Total (APKs, Web, AdMob, UnityAds)"
+                android:textColor="@color/text_primary"
+                android:textSize="13sp" />
+
+            <Switch
+                android:id="@+id/swBlockYtSpotify"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:checked="true"
+                android:text="Bloqueador YouTube &amp; Spotify Ads"
+                android:textColor="@color/text_primary"
+                android:textSize="13sp" />
+
+            <Switch
+                android:id="@+id/swAntiPornGore"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:checked="true"
+                android:text="AdGuard Family (Anti-Porn &amp; Anti-Gore)"
+                android:textColor="@color/text_primary"
+                android:textSize="13sp" />
+
+            <Switch
+                android:id="@+id/swAntiMalware"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:checked="true"
+                android:text="Anti-Malware, Phishing y Mineros Cripto"
+                android:textColor="@color/text_primary"
+                android:textSize="13sp" />
+
+            <Switch
+                android:id="@+id/swAntiTrackers"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:checked="true"
+                android:text="Anti-Trackers y Telemetría de Ubicación"
+                android:textColor="@color/text_primary"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🌐 Servidor DNS Privado / Filtrado"
+                android:textColor="@color/gold_bright"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <RadioGroup
+                android:id="@+id/rgDnsProvider"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp">
+
+                <RadioButton
+                    android:id="@+id/rbDnsCloudflareFast"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Cloudflare Gaming (1.1.1.1) — Ping Más Bajo (Sin filtro)"
+                    android:textColor="@color/status_green"
+                    android:textSize="12sp" />
+
+                <RadioButton
+                    android:id="@+id/rbDnsGoogleFast"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Google Gaming (8.8.8.8) — Estable para Juegos"
+                    android:textColor="@color/text_primary"
+                    android:textSize="12sp" />
+
+                <RadioButton
+                    android:id="@+id/rbDnsAdguardFamily"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:text="AdGuard Family (94.140.14.15) — Ads + Porn + Gore"
+                    android:textColor="@color/text_primary"
+                    android:textSize="12sp" />
+
+                <RadioButton
+                    android:id="@+id/rbDnsAdguardAds"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="AdGuard Ads (94.140.14.14) — Solo Anuncios/Trackers"
+                    android:textColor="@color/text_primary"
+                    android:textSize="12sp" />
+
+                <RadioButton
+                    android:id="@+id/rbDnsCloudflareFamily"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Cloudflare Family (1.1.1.3) — Ultra Rápido + Adultos"
+                    android:textColor="@color/text_primary"
+                    android:textSize="12sp" />
+
+                <RadioButton
+                    android:id="@+id/rbDnsMullvad"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Mullvad Family (194.242.2.6) — Privacidad Extrema"
+                    android:textColor="@color/text_primary"
+                    android:textSize="12sp" />
+
+                <RadioButton
+                    android:id="@+id/rbDnsQuad9"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Quad9 (9.9.9.9) — Seguridad Anti-Malware"
+                    android:textColor="@color/text_primary"
+                    android:textSize="12sp" />
+            </RadioGroup>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="➕ Bloquear Dominio Personalizado"
+                android:textColor="@color/gold_bright"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/etCustomDomainBlock"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_pill_dark"
+                    android:hint="ej. ads.ejemplo.com"
+                    android:inputType="textUri"
+                    android:paddingHorizontal="12dp"
+                    android:singleLine="true"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_secondary"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/btnAddBlockedDomain"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/bg_pill_gold"
+                    android:gravity="center"
+                    android:paddingHorizontal="14dp"
+                    android:text="Bloquear"
+                    android:textColor="@color/text_dark"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvBlockedLog"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Registro en vivo: esperando tráfico DNS..."
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
